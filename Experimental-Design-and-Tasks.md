@@ -3,24 +3,6 @@
 To evaluate the HeatMetro visualization tool, a within-subjects experiment was designed involving 12 developers. Participants were randomly assigned to 6 rotation groups (using a Latin Square design) to mitigate potential learning or fatigue effects. During the session, guided by a centralized web platform, each user completed four experimental blocks applied to various open-source repositories (`JSON-java`, `jpacman-framework`, `kagome`, `conc`, `commons-dbcp`, `commons-cli`). At the end of each task, execution time metrics were collected, alongside subjective assessments of cognitive load (NASA-TLX) and usability (SUS).
 
 The exact task statements used during the experiment are detailed below. To prevent memory bias, each task featured two equivalent complexity variants (A and B) applied to different repositories.
-
----
-
-## Table of Contents
-* [Task 1: Historical Evolution Analysis](#task-1-historical-evolution-analysis)
-  * [Task 1.1: Identification of High Churn](#task-11-identification-of-high-churn)
-  * [Task 1.2: Detection of Topological Events](#task-12-detection-of-topological-events)
-* [Task 2: Architecture Comprehension](#task-2-architecture-comprehension)
-  * [Task 2.1: Identification of Low-Profile Components](#task-21-identification-of-low-profile-components)
-  * [Task 2.2: Detection of Structural Density](#task-22-detection-of-structural-density)
-* [Task 3: Coverage Analysis](#task-3-coverage-analysis)
-  * [Task 3.1: Detection of Orphan Code](#task-31-detection-of-orphan-code)
-  * [Task 3.2: Temporal Trend Analysis](#task-32-temporal-trend-analysis)
-* [Task 4: Active Coverage Debt](#task-4-active-coverage-debt)
-  * [Task 4.1: Prioritization of Refactoring and Trends](#task-41-prioritization-of-refactoring-and-trends)
-
-
-
 ---
 
 ## Task 1: Historical Evolution Analysis
