@@ -1,6 +1,6 @@
 # Task Definitions and Experimental Procedure
 
-To evaluate the HeatMetro visualization tool, a within-subjects experiment was designed involving 12 developers. Participants were randomly assigned to 6 rotation groups (using a Latin Square design) to mitigate potential learning or fatigue effects. During the session, guided by a centralized web platform, each user completed four experimental blocks applied to various open-source repositories (`JSON-java`, `jpacman-framework`, `kagome`, `conc`, `commons-dbcp`, `commons-cli`). At the end of each task, execution time metrics were collected, alongside subjective assessments of cognitive load (NASA-TLX) and usability (SUS).
+To evaluate the HeatMetro visualization tool, a within-subjects experiment was designed involving 12 developers. Participants were randomly assigned to 6 rotation groups (using a Latin Square design) to mitigate potential learning or fatigue effects. During the session, each user completed four experimental blocks applied to various open-source repositories (`JSON-java`, `jpacman-framework`, `kagome`, `conc`, `commons-dbcp`, `commons-cli`). At the end of each task, execution time metrics were collected, alongside subjective assessments of cognitive load (NASA-TLX) and usability (SUS).
 
 The exact task statements used during the experiment are detailed below. To prevent memory bias, each task featured two equivalent complexity variants (A and B) applied to different repositories.
 
